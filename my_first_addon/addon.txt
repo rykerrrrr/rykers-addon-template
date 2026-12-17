@@ -1,0 +1,32 @@
+RYKERS ADDON 1
+# addon.txt says who this addon is. The game reads it first.
+# One "key = value" on each line. Lines that start with # are notes for people: the game skips them.
+# Plain characters only (normal keyboard letters, digits and signs), but not ~ < > % \ { } |
+
+# The id: 1 to 32 of a-z, 0-9, - and _. It must be exactly the same as this folder's name.
+# Pick your own, so it can't clash with someone else's addon.
+id = my_first_addon
+
+# The addon's name, 1 to 32 characters.
+title = My First Addon
+
+# Three numbers. Make it higher every time you share a changed addon.
+version = 1.0.0
+
+# You, 1 to 32 characters.
+author = Your Name
+
+# What it holds. This build reads "list" (spawn lists) and "mixed".
+kind = list
+
+# The addon API it needs. This build has api 0. A higher number means "needs a newer Rykers Mod".
+api = 0
+
+# "yes" if any of it could give the story away. Then it is hidden while No Spoilers is on.
+spoilers = no
+
+# Optional: up to 200 characters.
+description = A small test list: a few lights and party things in the Addons tab of the Q menu.
+
+# Optional: up to 32 characters.
+licence = MIT-0

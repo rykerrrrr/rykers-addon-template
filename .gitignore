@@ -1,0 +1,28 @@
+# Made by Windows and macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Made by Python when the checker runs
+__pycache__/
+*.pyc
+
+# Zips you make to share a release: upload them to a GitHub release, don't commit them
+*.zip
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Never commit programs or game files (the checker refuses them too)
+*.dll
+*.asi
+*.exe
+*.rpf
+*.ytd
+*.ydr
+*.yft
+*.ybn
+*.awc

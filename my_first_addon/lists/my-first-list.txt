@@ -1,0 +1,39 @@
+# my-first-list.txt: a spawn list. Every .txt file in the lists folder is one.
+# Lines that start with # are notes for people: the game skips them. Empty lines are fine too.
+
+# The first real line must be exactly this. It says what kind of file this is, and its version.
+RYKERS SPAWNLIST 1
+
+# [folder ...] starts a folder: one group on the left side of the Addons tab.
+# Its id: 1 to 32 of a-z, 0-9, - and _. Every folder in your addon needs its own id.
+[folder cozy_lights]
+# The tab of the normal menu these names come from: props, vehicles, people, animals or weapons.
+tab = props
+# The name shown in the menu, 1 to 32 characters.
+title = Cozy Lights
+# Lower numbers are shown first: 0 to 999. Without it, 500.
+order = 10
+# "items =" lists the things by their model names, separated by commas.
+# You can write as many "items =" lines as you like. They add up. Here it is one thing per line.
+# A candle
+items = prop_am_candle_01a
+# A lantern
+items = prop_am_light_lantern_01b
+# A tall floor lamp
+items = prop_am_light_floor_torchiere_01a
+# A work light on a stand
+items = prop_am_worklight_03a
+
+# A second folder in the same file.
+[folder party_corner]
+tab = props
+title = Party Corner
+order = 20
+# A bowling ball
+items = prop_am_bowling_ball_01a
+# A big tyre, the kind used for workouts
+items = prop_am_gym_tyre_01a
+# A balloon display
+items = prop_am_balloon_display_01c
+# A party light
+items = prop_am_dj_light_01a
