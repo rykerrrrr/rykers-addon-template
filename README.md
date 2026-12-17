@@ -1,5 +1,8 @@
 # Rykers Mod addon template
 
+![Make your own addon: click here to get started](docs/cover.png)
+
+
 A starting point for your own **Rykers Mod addon**. Rykers Mod is a sandbox mod for GTA VI on PC.
 
 This template is a **data addon**: a folder of plain text files that adds your own folders of things to the
